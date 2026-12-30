@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5435/identity_db
+    username: identity_user
+    password: 123456
+
+  main:
+    allow-circular-references: true
+server:
+  port: 9090
+eureka:
+  client:
+    enabled: false
+jwt:
+  secret: "c2lsdmVyc3ByaW5nYm9vdG5vcm1hbHNlY3VyZWtleW11c3RiZWxvbmc0NTY3ODkwMTIzNDU2Nzg5MDEy"
+  expiration: 3600000
